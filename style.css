@@ -153,6 +153,11 @@ h3 {
   margin-top: 12px;
 }
 
+.note {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
 .footer {
   padding-top: 32px;
   color: var(--muted);
